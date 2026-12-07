@@ -1,0 +1,488 @@
+{
+ "tanggal": "2026-12-08",
+ "dibuat": "8 Des 2026, 06.23 WIB",
+ "cuaca": {
+  "lokasi": "Banyumas",
+  "kondisi": "",
+  "suhu": "",
+  "kelembapan": "",
+  "besok": "",
+  "sumber": "",
+  "url": ""
+ },
+ "jelajah": {
+  "nama": "Museum Wayang Banyumas",
+  "jenis": "Budaya/sejarah",
+  "ringkasan": "Museum Wayang Banyumas atau Museum Wayang Sendhang Mas menyimpan beragam koleksi wayang dari berbagai gaya. Museum ini juga memamerkan gamelan, alat pembuatan wayang, benda pusaka, dan barang antik.",
+  "info": "Tiket Rp2.000 per orang; Senin-Sabtu 09.00-15.00 WIB, Minggu sampai 14.30 WIB",
+  "alamat": "Jalan Budi Utomo No. 1, Sudagaran, Banyumas",
+  "gambar": "https://cdn.goodnewsfromindonesia.id/gnfi/uploads/articles/large-a6235575-c601-48fd-b42a-354b38aa9805-37c7537c19840df4eac34c15dd146e83.jpg?tr=w-1200,h-675,fo-auto",
+  "url": "https://ceritakawan.goodnewsfromindonesia.id/wisata/menelusuri-keindahan-wayang-di-museum-wayang-banyumas"
+ },
+ "foto": {
+  "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261207-WA0195.jpg",
+  "keterangan": "Desa Ledug, Kecamatan Kembaran, mensosialisasikan pengelolaan sampah berbasis 3R dan Zero Waste bersama Universitas Amikom Purwokerto.",
+  "kredit": "Indie Banyumas",
+  "tanggal": "2026-12-08",
+  "url": "https://indiebanyumas.com/desa-ledug-ubah-sampah-jadi-berkah-dari-perbup-banyumas-hingga-ekonomi-sirkular/"
+ },
+ "topik": [
+  {
+   "id": "pwt",
+   "nama": "Purwokerto & Banyumas",
+   "item": [],
+   "kanal": [
+    {
+     "nama": "Radar Banyumas",
+     "situs": "https://radarbanyumas.disway.id/kategori/banyumas",
+     "item": [
+      {
+       "judul": "Tarif Trans Banyumas Umum Diusulkan Naik, Pelajar Tetap Bayar Rp 2.000 per Perjalanan",
+       "ringkasan": "Tarif Trans Banyumas untuk penumpang umum diusulkan naik, sedangkan pelajar tetap membayar Rp2.000 per perjalanan.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/purwokerto/read/158654/tarif-trans-banyumas-umum-diusulkan-naik-pelajar-tetap-bayar-rp-2000-per-perjalanan",
+       "gambar": ""
+      },
+      {
+       "judul": "Sopir Bus Diperiksa Pekan Depan, Terminal Bulupitu Purwokerto Siapkan Kuota 300 Orang",
+       "ringkasan": "Terminal Bulupitu Purwokerto menyiapkan kuota pemeriksaan untuk 300 sopir bus yang dijadwalkan pekan depan.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/purwokerto/read/158638/sopir-bus-diperiksa-pekan-depan-terminal-bulupitu-purwokerto-siapkan-kuota-300-orang",
+       "gambar": ""
+      },
+      {
+       "judul": "MKKS Usulkan TKAD SMP Banyumas Dihapus, SPMB SMA Gunakan Nilai TKA Pusat",
+       "ringkasan": "MKKS mengusulkan TKAD SMP di Banyumas dihapus, dan SPMB SMA menggunakan nilai TKA dari pusat.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/purwokerto/read/158636/mkks-usulkan-tkad-smp-banyumas-dihapus-spmb-sma-gunakan-nilai-tka-pusat",
+       "gambar": ""
+      },
+      {
+       "judul": "Bus Listrik Trans Banyumas Terganjal Modal, Operator Jajaki Skema Sewa dengan VKTR",
+       "ringkasan": "Rencana pengoperasian bus listrik Trans Banyumas terkendala modal, sehingga operator menjajaki skema sewa dengan VKTR.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/purwokerto/read/158606/bus-listrik-trans-banyumas-terganjal-modal-operator-jajaki-skema-sewa-dengan-vktr",
+       "gambar": ""
+      },
+      {
+       "judul": "Debit Embung Watuagung Banyumas Belum Pulih, Petani Tambak Masih Andalkan Saluran Lain untuk Irigasi Sawah",
+       "ringkasan": "Debit air Embung Watuagung belum pulih sehingga petani di Tambak masih mengandalkan saluran lain untuk mengairi sawah.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/banyumas/read/158605/debit-embung-watuagung-banyumas-belum-pulih-petani-tambak-masih-andalkan-saluran-lain-untuk-irigasi-sawah",
+       "gambar": ""
+      }
+     ]
+    },
+    {
+     "nama": "Suara Merdeka Banyumas",
+     "situs": "https://banyumas.suaramerdeka.com/",
+     "item": [
+      {
+       "judul": "Anggaran Penanganan Irigasi dan Bangun Embung di Banyumas Capai Rp 430 Miliar",
+       "ringkasan": "Anggaran untuk penanganan irigasi dan pembangunan embung di Banyumas mencapai Rp430 miliar.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/banyumas/0918008688/anggaran-penanganan-irigasi-dan-bangun-embung-di-banyumas-capai-rp-430-miliar",
+       "gambar": ""
+      },
+      {
+       "judul": "Edarkan Sabu, Pria di Purwokerto Ditangkap Polisi",
+       "ringkasan": "Polisi menangkap seorang pria di Purwokerto yang diduga mengedarkan sabu.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/banyumas/0918005601/edarkan-sabu-pria-di-purwokerto-ditangkap-polisi",
+       "gambar": ""
+      },
+      {
+       "judul": "330 Becak Listrik Bantuan Presiden Kembali Disalurkan di Banyumas",
+       "ringkasan": "Sebanyak 330 becak listrik bantuan Presiden kembali disalurkan kepada pengemudi becak di Banyumas.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/banyumas/0918002736/330-becak-listrik-bantuan-presiden-kembali-disalurkan-di-banyumas",
+       "gambar": ""
+      },
+      {
+       "judul": "Diduga Halangi Petugas PN Purwokerto saat Eksekusi Tanah di Wangon, Anggota DPRD Banyumas Dilaporkan ke Polisi",
+       "ringkasan": "Seorang anggota DPRD Banyumas dilaporkan ke polisi karena diduga menghalangi petugas PN Purwokerto saat eksekusi tanah di Wangon.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/banyumas/0918001754/diduga-halangi-petugas-pn-purwokerto-saat-eksekusi-tanah-di-wangon-anggota-dprd-banyumas-dilaporkan-ke-polisi",
+       "gambar": ""
+      },
+      {
+       "judul": "18.320 Anggota Pramuka Banyumas Resmi Sandang Predikat Pramuka Garuda, Bupati Ingatkan Pentingnya Keteladanan",
+       "ringkasan": "Sebanyak 18.320 anggota Pramuka Banyumas dilantik sebagai Pramuka Garuda di GOR Satria Purwokerto dan Bupati mengingatkan pentingnya keteladanan.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/banyumas/0918000941/18320-anggota-pramuka-banyumas-resmi-sandang-predikat-pramuka-garuda-bupati-ingatkan-pentingnya-keteladanan",
+       "gambar": ""
+      }
+     ]
+    },
+    {
+     "nama": "Serayunews",
+     "situs": "https://serayunews.com/category/banyumas",
+     "item": [
+      {
+       "judul": "Hujan Deras Mengguyur Wilayah Banyumas, Satu Rumah Roboh",
+       "ringkasan": "Hujan deras mengguyur wilayah Banyumas dan satu rumah dilaporkan roboh.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-07",
+       "url": "https://serayunews.com/hujan-deras-mengguyur-wilayah-banyumas-satu-rumah-roboh",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/Roboh-1054x675.jpg"
+      },
+      {
+       "judul": "Nataru 2026/2027, KAI Daop 5 Purwokerto Layani Angkutan Motor Gratis di Tiga Stasiun Ini",
+       "ringkasan": "KAI Daop 5 Purwokerto menyediakan layanan angkutan sepeda motor gratis di tiga stasiun selama masa Nataru 2026/2027.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-07",
+       "url": "https://serayunews.com/nataru-2026-2027-kai-daop-5-purwokerto-layani-angkutan-motor-gratis-di-tiga-stasiun-ini",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/Nataru-506x675.jpg"
+      },
+      {
+       "judul": "Mau Jadi Kepala Desa di Banyumas? Ini Syarat dan Ketentuan untuk Maju Pilkades 2027",
+       "ringkasan": "Artikel ini menjelaskan syarat dan ketentuan untuk maju sebagai calon kepala desa pada Pilkades 2027 di Banyumas.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-07",
+       "url": "https://serayunews.com/mau-jadi-kepala-desa-di-banyumas-ini-syarat-dan-ketentuan-untuk-maju-pilkades-2027",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/file_00000000eae88211923a406b5e0b16c8-1-1013x675.png"
+      },
+      {
+       "judul": "Bawaslu Banyumas Raih Peringkat I Humas Terinklusif di Anugerah Kehumasan 2026",
+       "ringkasan": "Bawaslu Banyumas meraih Peringkat I Humas Terinklusif pada Anugerah Kehumasan 2026.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-07",
+       "url": "https://serayunews.com/bawaslu-banyumas-raih-peringkat-i-humas-terinklusif-di-anugerah-kehumasan-2026",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/IMG-20261207-WA0007-900x675.jpg"
+      },
+      {
+       "judul": "Ruang Diskusi Kolaboratif Antara Pelajar, Penulis Buku, Media, dan Legislatif",
+       "ringkasan": "Pelajar, penulis buku, media, dan anggota legislatif bertemu dalam diskusi kolaboratif di Purwokerto yang berkaitan dengan film dokumenter dan Medok Institut.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-06",
+       "url": "https://serayunews.com/ruang-diskusi-kolaboratif-antara-pelajar-penulis-buku-media-dan-legislatif",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/Diakusi-1200x675.jpg"
+      }
+     ]
+    },
+    {
+     "nama": "Antara Jateng",
+     "situs": "https://jateng.antaranews.com/",
+     "item": [
+      {
+       "judul": "Bupati Banyumas pertahankan UHC warga tidak mampu",
+       "ringkasan": "Bupati Banyumas Sadewo Tri Lastiono menegaskan akan mempertahankan program UHC hingga akhir masa jabatannya pada 2029 agar warga tidak mampu tetap bisa berobat gratis.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-06",
+       "url": "https://jateng.antaranews.com/berita/657603/bupati-banyumas-pertahankan-uhc-warga-tidak-mampu",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/06/1001370304.jpg"
+      },
+      {
+       "judul": "Banyumas kembali terima becak listrik dari Presiden",
+       "ringkasan": "Banyumas kembali menerima becak listrik bantuan Presiden melalui Yayasan GSN di Pendopo Si Panji, Purwokerto. Secara nasional 19.450 unit telah disalurkan dari target 25.000 unit pada 2026.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-06",
+       "url": "https://jateng.antaranews.com/berita/657599/banyumas-kembali-terima-becak-listrik-dari-presiden",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/06/1001370289.jpg"
+      },
+      {
+       "judul": "Polisi ungkap produksi tisu mengandung obat keras di Banyumas",
+       "ringkasan": "Polresta Banyumas mengungkap dugaan produksi tisu mengandung lidokain di Kecamatan Jatilawang dan mengamankan lebih dari 147 ribu lembar tisu. Penyidik menelusuri bahan baku dan jalur distribusinya.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-05",
+       "url": "https://jateng.antaranews.com/berita/657423/polisi-ungkap-produksi-tisu-mengandung-obat-keras-di-banyumas",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/05/1001368469.jpg"
+      },
+      {
+       "judul": "Polda Jabar ekshumasi remaja asal Banyumas korban dugaan pengeroyokan",
+       "ringkasan": "Tim forensik Polda Jawa Barat mengekshumasi makam remaja asal Desa Piasa Kulon, Banyumas, yang diduga menjadi korban pengeroyokan di Bandung. Penyebab kematian masih menunggu hasil laboratorium.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-04",
+       "url": "https://jateng.antaranews.com/berita/657347/polda-jabar-ekshumasi-remaja-asal-banyumas-korban-dugaan-pengeroyokan",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/04/1001367337.jpg"
+      },
+      {
+       "judul": "OJK Purwokerto perketat pengawasan BPR dan BPRS",
+       "ringkasan": "OJK Purwokerto memperketat pengawasan BPR, BPRS, dan lembaga keuangan mikro karena rasio NPL BPR/BPRS mencapai 23,35 persen pada September 2026.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-04",
+       "url": "https://jateng.antaranews.com/berita/657263/ojk-purwokerto-perketat-pengawasan-bpr-dan-bprs",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/04/1001366282.jpg"
+      }
+     ]
+    },
+    {
+     "nama": "Media lain",
+     "situs": "",
+     "item": [
+      {
+       "judul": "Desa Ledug Ubah Sampah Jadi Berkah: Dari Perbup Banyumas hingga Ekonomi Sirkular",
+       "ringkasan": "Desa Ledug, Kecamatan Kembaran, bersama Universitas Amikom Purwokerto mensosialisasikan pengelolaan sampah berbasis 3R dan Zero Waste mengacu Perbup Banyumas Nomor 24 Tahun 2023. Warga diajak memilah sampah dan membentuk KSM pengelola sampah.",
+       "media": "Indie Banyumas",
+       "tanggal": "2026-12-08",
+       "url": "https://indiebanyumas.com/desa-ledug-ubah-sampah-jadi-berkah-dari-perbup-banyumas-hingga-ekonomi-sirkular/",
+       "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261207-WA0195.jpg"
+      },
+      {
+       "judul": "50LID Shooting Club Purwokerto Rayakan Ulang Tahun Ke Dua",
+       "ringkasan": "Klub menembak 50LID Purwokerto di bawah Perbakin Banyumas merayakan hari jadi kedua, antara lain dengan lomba menembak di lapangan Mako Gegana Purwokerto pada 5 Desember 2026.",
+       "media": "Suara Purwokerto",
+       "tanggal": "2026-12-07",
+       "url": "https://www.suarapurwokerto.com/hiburan/837350056720867328/50lid-shooting-club-purwokerto-rayakan-ulang-tahun-ke-dua",
+       "gambar": "https://img-cf-01.suarapurwokerto.com/uploads/2026/12/07/8ef0d190-98cb-47b7-b712-3707fa0ddecc.jpg"
+      },
+      {
+       "judul": "Korban Dugaan Penipuan Dana Talangan Karyawan Bank Jateng Syariah Purwokerto Bertambah, Kerugian Capai Rp790 Juta",
+       "ringkasan": "Kuasa hukum nasabah melaporkan kerugian hingga Rp790 juta akibat dugaan penipuan dana talangan oleh seorang karyawan Bank Jateng Syariah Cabang Purwokerto. Belum ada keterangan resmi dari pihak bank.",
+       "media": "Indie Banyumas",
+       "tanggal": "2026-12-07",
+       "url": "https://indiebanyumas.com/korban-dugaan-penipuan-dana-talangan-karyawan-bank-jateng-syariah-purwokerto-bertambah-kerugian-capai-rp790-juta/",
+       "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261207-WA0136.jpg"
+      },
+      {
+       "judul": "Usia 74 Tahun, Asparmin Tetap Semangat Ikuti Ujian Negara Amatir Radio",
+       "ringkasan": "Asparmin, anggota ORARI Lokal Banyumas berusia 74 tahun, menjadi peserta tertua Ujian Negara Amatir Radio Non-Reguler di Kebumen pada Minggu (6/12/2026).",
+       "media": "Suara Purwokerto",
+       "tanggal": "2026-12-07",
+       "url": "https://www.suarapurwokerto.com/banyumas/837235679531376640/usia-74-tahun-asparmin-tetap-semangat-ikuti-ujian-negara-amatir-radio",
+       "gambar": "https://img-cf-01.suarapurwokerto.com/uploads/2026/12/07/76b1d6fc-b8fa-420b-a38d-0e088aace7cb.jpg"
+      },
+      {
+       "judul": "Kirim Dua Pegiat, SSI-WTK Banyumas Raih Emas dan Perak di FORDA Jateng 2026",
+       "ringkasan": "Inorga SSI-WTK Banyumas meraih satu emas dan satu perak di FORDA Jawa Tengah 2026 di Semarang pada Sabtu (5/12/2026).",
+       "media": "Suara Purwokerto",
+       "tanggal": "2026-12-06",
+       "url": "https://www.suarapurwokerto.com/purwokerto/836832465329856512/kirim-dua-pegiat-ssi-wtk-banyumas-raih-emas-dan-perak-di-forda-jateng-2026",
+       "gambar": "https://img-cf-01.suarapurwokerto.com/uploads/2026/12/06/475b2907-4f25-4286-9133-8e684baf5b8c.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pajak",
+   "nama": "Aturan pajak terbaru",
+   "item": [
+    {
+     "judul": "Buruan! Penghapusan Sanksi Pajak 100% Cuma Sampai 31 Desember 2026",
+     "ringkasan": "DJP menawarkan pengurangan atau penghapusan sanksi administrasi pajak hingga 100 persen untuk tindakan pada 8 Oktober sampai 31 Desember 2026 berdasarkan KEP-239/PJ/2026. Program ini tidak menghapus pokok pajak terutang.",
+     "media": "CNBC Indonesia",
+     "tanggal": "2026-12-04",
+     "url": "https://www.cnbcindonesia.com/news/20261204070714-4-791022/buruan-penghapusan-sanksi-pajak-100-cuma-sampai-31-desember-2026",
+     "gambar": "https://awsimages.detik.net.id/visual/2025/11/17/gedung-kementerian-keuangan-ri-direktorat-jenderal-pajak-selasa-17112025-1763361291730_169.jpeg?w=650&q=90"
+    },
+    {
+     "judul": "DJP Temukan 475 Ribu Wajib Pajak Hapus Bupot PPh, Potensi Pajak Rp2 Triliun",
+     "ringkasan": "DJP mengirim email imbauan kepada 475.698 wajib pajak orang pribadi yang terindikasi menghapus bukti potong PPh dari draf SPT Tahunan 2025, dengan nilai PPh sekitar Rp2,01 triliun.",
+     "media": "PajakOnline",
+     "tanggal": "2026-12-03",
+     "url": "https://www.pajakonline.com/djp-temukan-475-ribu-wajib-pajak-hapus-bupot-pph-potensi-pajak-rp2-triliun",
+     "gambar": "https://www.pajakonline.com/wp-content/uploads/og/djp-temukan-475-ribu-wajib-pajak-hapus-bupot-pph-potensi-pajak-rp2-triliun-v4.jpg"
+    },
+    {
+     "judul": "PTKP Diusulkan Naik, DJP: Masih Dikaji, Belum Ada Keputusan Final",
+     "ringkasan": "DJP menyatakan usulan kenaikan PTKP masih dikaji, termasuk simulasi besaran, potensi kehilangan penerimaan, dan opsi itemized deduction, sehingga belum ada keputusan final.",
+     "media": "Okezone",
+     "tanggal": "2026-12-04",
+     "url": "https://economy.okezone.com/read/2026/12/04/320/3257894/ptkp-diusulkan-naik-djp-masih-dikaji-belum-ada-keputusan-final",
+     "gambar": ""
+    },
+    {
+     "judul": "DJP Dinamisasi Angsuran PPh Pasal 25 November–Desember 2026",
+     "ringkasan": "DJP mendorong penyesuaian angsuran PPh Pasal 25 untuk November dan Desember 2026, terutama bagi badan usaha yang usahanya tumbuh, dan menegaskan kebijakan ini bukan ijon pajak.",
+     "media": "PajakOnline",
+     "tanggal": "2026-11-19",
+     "url": "https://www.pajakonline.com/djp-dinamisasi-angsuran-pph-pasal-25-november-desember-2026",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "djp",
+   "nama": "Kemenkeu & DJP",
+   "item": [
+    {
+     "judul": "Penerimaan Negara Masih Kurang Rp234,6 Triliun di Desember 2026",
+     "ringkasan": "Pendapatan negara hingga akhir November 2026 mencapai Rp2.919 triliun atau tumbuh 24,1 persen. Pemerintah masih harus mengejar kekurangan Rp234,6 triliun pada Desember untuk mencapai target APBN Rp3.153,6 triliun.",
+     "media": "CNBC Indonesia",
+     "tanggal": "2026-12-07",
+     "url": "https://www.cnbcindonesia.com/news/20261207130406-4-791670/penerimaan-negara-masih-kurang-rp2346-triliun-di-desember-2026",
+     "gambar": "https://awsimages.detik.net.id/visual/2026/12/07/komisi-xi-dpr-ri-rapat-kerja-dengan-mneteri-keuangan-ojk-dan-lps-senin-7122026-1796620798707_169.png?w=650&q=90"
+    },
+    {
+     "judul": "Menkeu Suahasil sebut APBN defisit 1,8 persen pada November",
+     "ringkasan": "Defisit APBN hingga November 2026 tercatat Rp464,7 triliun atau 1,8 persen terhadap PDB. Pendapatan negara Rp2.919,0 triliun atau 92,6 persen dari target, sedangkan belanja Rp3.383,7 triliun.",
+     "media": "ANTARA",
+     "tanggal": "2026-12-07",
+     "url": "https://www.antaranews.com/berita/5903647/menkeu-suahasil-sebut-apbn-defisit-18-persen-pada-november",
+     "gambar": "https://img.antaranews.com/cache/1200x800/2026/12/07/WhatsApp-Image-2026-12-07-at-12.45.51.jpeg"
+    },
+    {
+     "judul": "Penerimaan Pajak 2026 Bisa Tidak Capai Target, Shortfall Diproyeksikan hingga Rp78 Triliun",
+     "ringkasan": "CORE Indonesia memproyeksikan kekurangan penerimaan pajak 2026 sebesar Rp47 triliun hingga Rp78 triliun, sementara outlook pemerintah Rp2.310,8 triliun atau sekitar 98 persen dari target.",
+     "media": "PajakOnline",
+     "tanggal": "2026-11-30",
+     "url": "https://www.pajakonline.com/penerimaan-pajak-2026-bisa-tidak-capai-target-shortfall-diproyeksikan-hingga-rp78-triliun",
+     "gambar": ""
+    },
+    {
+     "judul": "Kemenkeu: Penerimaan pajak di Sumut Rp26,19 triliun hingga Oktober",
+     "ringkasan": "Penerimaan pajak di Sumatera Utara mencapai Rp26,19 triliun hingga Oktober 2026 atau 81,04 persen dari target Rp32,32 triliun.",
+     "media": "ANTARA",
+     "tanggal": "2026-12-04",
+     "url": "https://www.antaranews.com/berita/5898035/kemenkeu-penerimaan-pajak-di-sumut-rp2619-triliun-hingga-oktober",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "jateng",
+   "nama": "Ekonomi Jawa Tengah",
+   "item": [
+    {
+     "judul": "Jateng Siapkan 12 Kawasan Industri Baru, Ahmad Luthfi Tekankan Keterlibatan UMKM",
+     "ringkasan": "Pemprov Jawa Tengah mendorong pengembangan 12 kawasan industri baru selain 12 kawasan yang sudah ada, dengan menekankan keterlibatan UMKM dan tenaga kerja lokal.",
+     "media": "Mettanews",
+     "tanggal": "2026-11-23",
+     "url": "https://mettanews.id/jateng-siapkan-12-kawasan-industri-baru-ahmad-luthfi-tekankan-keterlibatan-umkm/",
+     "gambar": "https://mettanews.id/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-14.24.03-scaled-e1795431000788.jpeg"
+    },
+    {
+     "judul": "Investasi Jawa Tengah Tembus Rp72,54 Triliun, UMKM Didorong Masuk Rantai Pasok Industri",
+     "ringkasan": "Realisasi investasi Jawa Tengah hingga triwulan III 2026 mencapai Rp72,54 triliun dari 82.420 proyek, dan Pemprov memperkuat kolaborasi dengan Bank Indonesia untuk pemberdayaan UMKM.",
+     "media": "Spektroom",
+     "tanggal": "2026-11-28",
+     "url": "https://spektroom.co.id/investasi-jawa-tengah-tembus-rp72-54-triliun-umkm-didorong-masuk-rantai-pasok-industri/",
+     "gambar": "https://spektroom.co.id/content/images/size/w1200/2026/11/1001587154.jpg"
+    },
+    {
+     "judul": "Ahmad Luthfi Ingin Investasi Jawa Tengah Libatkan UMKM dan Serap Pekerja Lokal",
+     "ringkasan": "Gubernur Jawa Tengah menyatakan investasi yang masuk harus melibatkan UMKM dan tenaga kerja lokal, disampaikan dalam Forum Akselerasi Ekonomi Daerah 2026 Regional Jawa dan Bali.",
+     "media": "TIMES Indonesia",
+     "tanggal": "",
+     "url": "https://timesindonesia.co.id/ekonomi/618963/ahmad-luthfi-ingin-investasi-jawa-tengah-libatkan-umkm-dan-serap-pekerja-lokal",
+     "gambar": ""
+    },
+    {
+     "judul": "Investasi Temanggung capai Rp2,07 triliun hingga November 2026",
+     "ringkasan": "Realisasi investasi Temanggung hingga akhir November 2026 mencapai Rp2,07 triliun atau sekitar 96 persen dari target, terdiri dari 9.708 proyek.",
+     "media": "ANTARA",
+     "tanggal": "2026-12-04",
+     "url": "https://www.antaranews.com/berita/5898439/investasi-temanggung-capai-rp207-triliun-hingga-november-2026",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "desa",
+   "nama": "Kebijakan pemerintah desa",
+   "item": [
+    {
+     "judul": "Hingga Desember 2026, 30.000 Gerai Kopdes Merah Putih Dibangun, 7.000 Beroperasi",
+     "ringkasan": "Menteri Koperasi menyebut pembangunan fisik Koperasi Desa Merah Putih mencapai 30.000 unit dan sekitar 7.000 di antaranya sudah beroperasi.",
+     "media": "Duta TV",
+     "tanggal": "2026-12-05",
+     "url": "https://dutatv.com/hingga-desember-2026-30-000-gerai-kopdes-merah-putih-dibangun-7-000-beroperasi/",
+     "gambar": "https://dutatv.com/wp-content/uploads/2026/12/images-10.jpeg"
+    },
+    {
+     "judul": "Kopdes Merah Putih dan BUMDes Didorong Bersinergi agar Tak Tumpang Tindih",
+     "ringkasan": "Koperasi Desa Merah Putih dan BUMDes didorong bersinergi agar usaha keduanya tidak tumpang tindih.",
+     "media": "RMOL",
+     "tanggal": "2026-12-06",
+     "url": "https://rmol.id/politik/read/2026/12/06/730886/kopdes-merah-putih-dan-bumdes-didorong-bersinergi-agar-tak-tumpang-tindih",
+     "gambar": ""
+    },
+    {
+     "judul": "Mendes Yandri Klaim 6.558 Kopdes Merah Putih Sudah Beroperasi, Tahap Operasional Butuh Proses Komprehensif",
+     "ringkasan": "Menteri Desa Yandri Susanto menyebut 6.558 Kopdes Merah Putih sudah beroperasi dan tahap operasional membutuhkan proses yang komprehensif.",
+     "media": "Kompas",
+     "tanggal": "2026-12-04",
+     "url": "https://regional.kompas.com/read/2026/12/04/194555078/mendes-yandri-klaim-6558-kopdes-merah-putih-sudah-beroperasi-tahap",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "kampus",
+   "nama": "Universitas (Unsoed)",
+   "item": [
+    {
+     "judul": "SEMA Fakultas Syariah UIN Saizu Tampung Aspirasi Mahasiswa lewat Public Hearing 2026",
+     "ringkasan": "SEMA Fakultas Syariah UIN Saizu Purwokerto menggelar Public Hearing 2026 pada Kamis (3/12/2026) yang membahas sarana prasarana, kualitas pembelajaran, dan kompetensi lomba mahasiswa.",
+     "media": "Indie Banyumas",
+     "tanggal": "2026-12-04",
+     "url": "https://indiebanyumas.com/sema-fakultas-syariah-uin-saizu-tampung-aspirasi-mahasiswa-lewat-public-hearing-2026/",
+     "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261204-WA0194.jpg"
+    },
+    {
+     "judul": "Agenda Jalan Sehat Puncak Dies Natalis ke-64 UIN Saizu Meriah, Teguhkan Kiprah Kampus Desa Mendunia",
+     "ringkasan": "Jalan sehat menjadi puncak Dies Natalis ke-64 UIN Saizu Purwokerto pada Minggu (15/11/2026) dan diikuti ribuan masyarakat serta sivitas akademika.",
+     "media": "UIN Saizu",
+     "tanggal": "2026-11-15",
+     "url": "https://uinsaizu.ac.id/berita/agenda-jalan-sehat-puncak-dies-natalis-ke-64-uin-saizu-meriah-teguhkan-kiprah-kampus-desa-mendunia",
+     "gambar": "https://uinsaizu.ac.id/saizu/thumb/Agenda_Jalan_Sehat_Puncak_Dies_Natalis_ke-64_UIN_Saizu_Meriah_Teguhkan_Kiprah_Kampus_Desa_Mendunia.webp?v=1794729035"
+    },
+    {
+     "judul": "Calon Wisudawan Unsoed Didorong Miliki Kompetensi Kewirausahaan",
+     "ringkasan": "Calon wisudawan Unsoed didorong memiliki kompetensi kewirausahaan sebelum lulus.",
+     "media": "Suara Merdeka Banyumas",
+     "tanggal": "",
+     "url": "https://banyumas.suaramerdeka.com/pendidikan/0918004034/calon-wisudawan-unsoed-didorong-miliki-kompetensi-kewirausahaan",
+     "gambar": ""
+    },
+    {
+     "judul": "UIN Saizu Purwokerto Buka 102 Formasi Dosen CPNS 2026, Ini Rinciannya",
+     "ringkasan": "UIN Saizu Purwokerto membuka 102 formasi dosen pada seleksi CPNS 2026.",
+     "media": "Espos",
+     "tanggal": "",
+     "url": "https://news.espos.id/uin-saizu-purwokerto-buka-102-formasi-dosen-cpns-2026-ini-rinciannya-2271655",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "psn",
+   "nama": "Proyek nasional & kebijakan terkait pajak",
+   "item": [
+    {
+     "judul": "KAI hingga Bulog Bakal Terima PMN Rp 11,47 Triliun",
+     "ringkasan": "Pemerintah mengajukan PMN Rp11,47 triliun ke Komisi XI DPR untuk KAI, Len Industri, SMF, dan Bulog guna mendukung program prioritas nasional.",
+     "media": "Beritasatu",
+     "tanggal": "2026-12-07",
+     "url": "https://www.beritasatu.com/ekonomi/3046628/kai-hingga-bulog-bakal-terima-pmn-rp-1147-triliun",
+     "gambar": "https://img2.beritasatu.com/cache/beritasatu/960x620-w/2026/12/1796318821-5000x3333.webp"
+    },
+    {
+     "judul": "Diskon Tol Nataru 2026-2027 Direncanakan 30 Persen, Ini Jadwal yang Dibahas",
+     "ringkasan": "Pemerintah menyiapkan rencana diskon tarif tol sekitar 30 persen selama tiga hari pada libur Nataru 2026/2027 di Jawa dan Sumatra, namun jadwalnya belum final.",
+     "media": "Pewarta",
+     "tanggal": "2026-12-04",
+     "url": "https://www.pewarta.co.id/2026/12/diskon-tol-nataru-2026-2027-direncanakan-30-persen-ini-jadwal-yang-dibahas.html",
+     "gambar": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI5jdr3oEuISzjU3Z8HqKtzHchfvui82PdLSc8hN0djN2fvh6ML6U_Ai4saIKPLUVEhs4gv7MnLUCfhsyEnjPdcoje9yrIvKPuQ2oBtjiND1mMU9Y-Sl5jK2lsqr3e2oWu5SZ7oMeYx6v6gacVd2RRzYqC7AcXWwAwnl80Q8zsteWjBMEIIKVJYefUlKU/w1200-h675-p-k-no-nu/diskon-tol-nataru-2026-2027-direncanakan-30-persen-ini-jadwal-yang-dibahas.jpg"
+    },
+    {
+     "judul": "Danantara hingga Email DJP, Ini Aturan dan Pengumuman Pajak November",
+     "ringkasan": "Rekap aturan pajak November 2026, antara lain PP 41/2026 tentang perlakuan pajak transaksi BPI Danantara dan holding BUMN, serta pengumuman DJP soal email imbauan.",
+     "media": "DDTCNews",
+     "tanggal": "2026-12-02",
+     "url": "https://news.ddtc.co.id/berita/download-peraturan/1824583/danantara-hingga-email-djp-ini-aturan-dan-pengumuman-pajak-november",
+     "gambar": ""
+    },
+    {
+     "judul": "Kakorlantas Cek Jalur Tol Jateng-DIY Jelang Nataru 2026, One Way hingga Antisipasi Banjir",
+     "ringkasan": "Kakorlantas Polri mengecek jalur tol Jawa Tengah-DIY menjelang Nataru 2026, termasuk rencana one way dan antisipasi banjir.",
+     "media": "BeritaTrans",
+     "tanggal": "2026-12-04",
+     "url": "https://beritatrans.com/news/fb66925b-144f-4c33-a17d-0cacc25d0c9d",
+     "gambar": ""
+    }
+   ]
+  }
+ ]
+}

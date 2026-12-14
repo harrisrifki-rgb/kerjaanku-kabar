@@ -1,0 +1,520 @@
+{
+ "tanggal": "2026-12-15",
+ "dibuat": "15 Des 2026, 06.23 WIB",
+ "cuaca": {
+  "lokasi": "Banyumas",
+  "kondisi": "Hujan ringan siang hingga sore di wilayah Purwokerto (prakiraan sepekan 14-20 Desember)",
+  "suhu": "23-31°C",
+  "kelembapan": "67-98%",
+  "besok": "Hujan sedang, kadang disertai petir, berpotensi di beberapa kecamatan pada 16-18 Desember",
+  "sumber": "Tabloid Elemen (berdasarkan data BMKG)",
+  "url": "https://tabloidelemen.com/prakiraan-cuaca-banyumas-sepekan-14-20-desember-2026/"
+ },
+ "jelajah": {
+  "nama": "Masjid Saka Tunggal Cikakak",
+  "jenis": "Budaya/sejarah",
+  "ringkasan": "Masjid Saka Tunggal Cikakak tergolong masjid yang sudah cukup tua dan masih sangat kental dengan unsur kejawen. Ciri khasnya adalah satu tiang penyangga utama berukir di bagian dalam masjid, yang menjadi asal nama Masjid Saka Tunggal.",
+  "info": "Masuk kawasan masjid Rp5.000 (menurut artikel 2023).",
+  "alamat": "Desa Cikakak, Kecamatan Wangon, Kabupaten Banyumas",
+  "gambar": "https://cdn.goodnewsfromindonesia.id/gnfi/uploads/articles/large-whatsapp-image-2023-10-03-at-12-49-30-69d061c1371f7da2a73b1d43884d3218.jpg?tr=w-1200,h-675,fo-auto",
+  "url": "https://ceritakawan.goodnewsfromindonesia.id/sejarah/kilas-sejarah-keunikan-masjid-saka-tunggal-cikakak-kabupaten-banyumas"
+ },
+ "foto": {
+  "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261214-WA0177.jpg",
+  "keterangan": "Polresta Banyumas menanam pohon di Hutan Kota Purwokerto untuk mencegah tanah longsor dan karhutla dalam program Green Policing.",
+  "kredit": "Indie Banyumas",
+  "tanggal": "2026-12-14",
+  "url": "https://indiebanyumas.com/antisipasi-longsor-dan-karhutla-polresta-banyumas-tanam-pohon-di-hutan-kota-purwokerto/"
+ },
+ "topik": [
+  {
+   "id": "pwt",
+   "nama": "Purwokerto & Banyumas",
+   "item": [],
+   "kanal": [
+    {
+     "nama": "Radar Banyumas",
+     "situs": "https://radarbanyumas.disway.id/kategori/banyumas",
+     "item": [
+      {
+       "judul": "Menuju Dua Tahun Sadewo - Lintarti: Kerja Nyata Untuk Banyumas Pas",
+       "ringkasan": "Tulisan menjelang dua tahun kepemimpinan Bupati Sadewo dan Wakil Bupati Lintarti di Kabupaten Banyumas.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/banyumas/read/158784/menuju-dua-tahun-sadewo-lintarti-kerja-nyata-untuk-banyumas-pas",
+       "gambar": ""
+      },
+      {
+       "judul": "12 Mahasiswa Unsoed Terjebak Luapan Sungai Lirip, Hujan di Puncak Slamet Picu Kenaikan Debit Air",
+       "ringkasan": "Sebanyak 12 mahasiswa Unsoed terjebak luapan Sungai Lirip setelah hujan di puncak Slamet memicu kenaikan debit air.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/purwokerto/read/158817/12-mahasiswa-unsoed-terjebak-luapan-sungai-lirip-hujan-di-puncak-slamet-picu-kenaikan-debit-air",
+       "gambar": ""
+      },
+      {
+       "judul": "Bulog Tanam 1.000 Pohon di Baturraden, Pramuka Banyumas Dilibatkan dalam Konservasi Kawasan Perkemahan",
+       "ringkasan": "Bulog menanam 1.000 pohon di Baturraden dengan melibatkan Pramuka Banyumas untuk konservasi kawasan perkemahan.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/purwokerto/read/158800/bulog-tanam-1000-pohon-di-baturraden-pramuka-banyumas-dilibatkan-dalam-konservasi-kawasan-perkemahan",
+       "gambar": ""
+      },
+      {
+       "judul": "Harga Naik, Daya Beli Tertekan: Bagaimana Statistika Membaca Perubahan Harga Kebutuhan Pokok di Banyumas?",
+       "ringkasan": "Tulisan ini membahas cara statistika membaca perubahan harga kebutuhan pokok dan tekanan daya beli di Banyumas.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/purwokerto/read/158790/harga-naik-daya-beli-tertekan-bagaimana-statistika-membaca-perubahan-harga-kebutuhan-pokok-di-banyumas",
+       "gambar": ""
+      },
+      {
+       "judul": "David Okta Resmi Jadi Anggota DPRD Banyumas, PAW Gantikan Subagyo, Masuk Komisi I",
+       "ringkasan": "David Okta resmi dilantik sebagai anggota DPRD Banyumas melalui PAW menggantikan Subagyo dan masuk Komisi I.",
+       "media": "Radar Banyumas",
+       "tanggal": "",
+       "url": "https://radarbanyumas.disway.id/purwokerto/read/158771/david-okta-resmi-jadi-anggota-dprd-banyumas-paw-gantikan-subagyo-masuk-komisi-i",
+       "gambar": ""
+      }
+     ]
+    },
+    {
+     "nama": "Suara Merdeka Banyumas",
+     "situs": "https://banyumas.suaramerdeka.com/",
+     "item": [
+      {
+       "judul": "Waspadai Risiko Inflasi Akhir Tahun, BI Purwokerto Dorong Penguatan Sinergi TPID",
+       "ringkasan": "BI Purwokerto mendorong penguatan sinergi TPID untuk mewaspadai risiko inflasi akhir tahun.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/ekonomi/0918039147/waspadai-risiko-inflasi-akhir-tahun-bi-purwokerto-dorong-penguatan-sinergi-tpid",
+       "gambar": ""
+      },
+      {
+       "judul": "Pastikan Kualitas Pembangunan 2026, Bupati Banyumas Sadewo Lakukan Safari Pembangunan Tinjau Sejumlah Proyek Strategis",
+       "ringkasan": "Bupati Banyumas Sadewo melakukan safari pembangunan untuk meninjau sejumlah proyek strategis dan memastikan kualitas pembangunan 2026.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/banyumas/0918038260/pastikan-kualitas-pembangunan-2026-bupati-banyumas-sadewo-lakukan-safari-pembangunan-tinjau-sejumlah-proyek-strategis",
+       "gambar": ""
+      },
+      {
+       "judul": "Kreatif! Umat Gereja Santo Yosep Purwokerto Sulap Barang Bekas Jadi Pohon Natal",
+       "ringkasan": "Umat Gereja Santo Yosep Purwokerto membuat pohon Natal dari barang bekas.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/banyumas/0918036922/kreatif-umat-gereja-santo-yosep-purwokerto-sulap-barang-bekas-jadi-pohon-natal",
+       "gambar": ""
+      },
+      {
+       "judul": "Polresta Banyumas Bentuk Satgas Anti Narkoba Pelajar",
+       "ringkasan": "Polresta Banyumas membentuk satgas antinarkoba di kalangan pelajar.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/banyumas/0918036222/polresta-banyumas-bentuk-satgas-anti-narkoba-pelajar",
+       "gambar": ""
+      },
+      {
+       "judul": "Banyumas Didorong Segera Tetapkan Desain Olahraga Daerah, Jadi Acuan Pembinaan Atlet Berprestasi",
+       "ringkasan": "Banyumas didorong segera menetapkan desain olahraga daerah sebagai acuan pembinaan atlet berprestasi.",
+       "media": "Suara Merdeka Banyumas",
+       "tanggal": "",
+       "url": "https://banyumas.suaramerdeka.com/olahraga/0918031141/banyumas-didorong-segera-tetapkan-desain-olahraga-daerah-jadi-acuan-pembinaan-atlet-berprestasi",
+       "gambar": ""
+      }
+     ]
+    },
+    {
+     "nama": "Serayunews",
+     "situs": "https://serayunews.com/category/banyumas",
+     "item": [
+      {
+       "judul": "Dugaan Korupsi di Unsoed: Salah Satu Tersangka Buat Pengakuan Bersalah ke KPK dan Siap Jadi Saksi Mahkota",
+       "ringkasan": "Dalam kasus dugaan korupsi di Unsoed, salah satu tersangka disebut membuat pengakuan bersalah kepada KPK dan siap menjadi saksi mahkota.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-14",
+       "url": "https://serayunews.com/dugaan-korupsi-di-unsoed-salah-satu-tersangka-buat-pengakuan-bersalah-ke-kpk-dan-siap-jadi-saksi-mahkota",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/her-900x675.jpg"
+      },
+      {
+       "judul": "Bupati Banyumas Pastikan Pembangunan yang Dilakukan Pemkab Dirasakan Manfaatnya oleh Masyarakat",
+       "ringkasan": "Bupati Banyumas menegaskan pembangunan yang dilakukan Pemkab dirasakan manfaatnya oleh masyarakat, antara lain dalam Safari Pembangunan ke RSUD Ajibarang.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-14",
+       "url": "https://serayunews.com/bupati-banyumas-pastikan-pembangunan-yang-dilakukan-pemkab-dirasakan-manfaatnya-oleh-masyarakat",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/IMG-20261214-WA0054-1-1013x675.jpg"
+      },
+      {
+       "judul": "KAI Daop 5 Siapkan 210 Ribu Kursi untuk Nataru 2026/2027, Tiket Terjual 51 Persen",
+       "ringkasan": "KAI Daop 5 Purwokerto menyiapkan 210 ribu kursi untuk angkutan Nataru 2026/2027, dan tiket yang terjual sudah 51 persen.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-14",
+       "url": "https://serayunews.com/kai-daop-5-siapkan-210-ribu-kursi-untuk-nataru-2026-2027-tiket-terjual-51-persen",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/IMG-20261214-WA0051-900x675.jpg"
+      },
+      {
+       "judul": "Tanam Pohon di Hutan Kota Purwokerto, Polresta Banyumas Perkuat Upaya Cegah Bencana",
+       "ringkasan": "Polresta Banyumas menanam pohon di Hutan Kota Purwokerto untuk memperkuat pencegahan bencana dalam program Green Policing.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-14",
+       "url": "https://serayunews.com/tanam-pohon-di-hutan-kota-purwokerto-polresta-banyumas-perkuat-upaya-cegah-bencana",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/IMG-20261214-WA0033-1010x675.jpg"
+      },
+      {
+       "judul": "Harga Cabai hingga Ayam Berpotensi Bergejolak di Akhir Tahun, Ini Strategi BI Purwokerto Jaga Inflasi",
+       "ringkasan": "BI Purwokerto menyampaikan strategi menjaga inflasi di tengah potensi gejolak harga cabai hingga ayam menjelang akhir tahun.",
+       "media": "Serayunews",
+       "tanggal": "2026-12-14",
+       "url": "https://serayunews.com/harga-cabai-hingga-ayam-berpotensi-bergejolak-di-akhir-tahun-ini-strategi-bi-purwokerto-jaga-inflasi",
+       "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/BI-900x675.jpg"
+      }
+     ]
+    },
+    {
+     "nama": "Antara Jateng",
+     "situs": "https://jateng.antaranews.com/",
+     "item": [
+      {
+       "judul": "BI Purwokerto memperkuat sinergi guna jaga stabilitas harga pangan",
+       "ringkasan": "KPwBI Purwokerto mendorong sinergi antardaerah untuk menjaga pasokan dan harga pangan di eks Keresidenan Banyumas, termasuk pemetaan neraca pangan dan kerja sama dengan sentra produksi seperti Wonosobo dan Temanggung.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-14",
+       "url": "https://jateng.antaranews.com/berita/658987/bi-purwokerto-memperkuat-sinergi-guna-jaga-stabilitas-harga-pangan",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/14/1001382988.jpg"
+      },
+      {
+       "judul": "Pemkab Banyumas mengajak masyarakat rawat pohon untuk jaga sumber air",
+       "ringkasan": "Pemkab Banyumas mengajak masyarakat dan Pramuka merawat 1.000 bibit pohon yang ditanam Perum Bulog di Wanawisata Baturraden untuk menjaga sumber air, serta meluncurkan gerakan Satu Desa Satu Sumber Mata Air.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-12",
+       "url": "https://jateng.antaranews.com/berita/658811/pemkab-banyumas-mengajak-masyarakat-rawat-pohon-untuk-jaga-sumber-air",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/12/1000962113.jpg"
+      },
+      {
+       "judul": "Kwarcab Banyumas dorong pengurus Pramuka agar adaptif dan melek digital",
+       "ringkasan": "Kwarcab Pramuka Banyumas mendorong peningkatan kapasitas pengurus lewat upgrading dan penguatan digitalisasi organisasi dalam kegiatan di Wanawisata Baturraden.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-12",
+       "url": "https://jateng.antaranews.com/berita/658807/kwarcab-banyumas-dorong-pengurus-pramuka-agar-adaptif-dan-melek-digital",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/12/1001379891.jpg"
+      },
+      {
+       "judul": "Polresta Banyumas perkuat pengawasan narkoba di THM",
+       "ringkasan": "Polresta Banyumas bersama BNNK, Denpom, dan Satpol PP merazia tiga tempat karaoke di Purwokerto; tidak ditemukan barang bukti dan seluruh tes urine negatif.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-12",
+       "url": "https://jateng.antaranews.com/berita/658763/polresta-banyumas-perkuat-pengawasan-narkoba-di-thm",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/12/1001379847.jpg"
+      },
+      {
+       "judul": "Pemkab Banyumas menyiapkan revitalisasi Pasar Wage secara bertahap",
+       "ringkasan": "Pemkab Banyumas menyiapkan revitalisasi Pasar Wage Purwokerto secara bertahap dengan menata kawasan dan membebaskan lahan sisi selatan; kebutuhan anggaran sekitar Rp50 miliar masih dicari sumbernya.",
+       "media": "Antara Jateng",
+       "tanggal": "2026-12-11",
+       "url": "https://jateng.antaranews.com/berita/658615/pemkab-banyumas-menyiapkan-revitalisasi-pasar-wage-secara-bertahap",
+       "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/11/1001377801.jpg"
+      }
+     ]
+    },
+    {
+     "nama": "Media lain",
+     "situs": "",
+     "item": [
+      {
+       "judul": "Wamenko Pangan Sebut Banyumas Layak Jadi Contoh Pengelolaan Sampah Nasional",
+       "ringkasan": "Wamenko Pangan Hanif Faisol Nurofiq menilai pengelolaan sampah mandiri oleh kelompok swadaya masyarakat Banyumas layak ditiru, setelah meninjau lima lokasi termasuk TPST Sokaraja Kulon pada 13 Desember 2026.",
+       "media": "Indie Banyumas",
+       "tanggal": "2026-12-14",
+       "url": "https://indiebanyumas.com/wamenko-pangan-sebut-banyumas-layak-jadi-contoh-pengelolaan-sampah-nasional/",
+       "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261214-WA0124.jpg"
+      },
+      {
+       "judul": "Aspirasi Pedagang Pasar Wage Tak Tersalurkan, Perkumpulan Lintas Disiapkan Jadi Wadah Perlindungan",
+       "ringkasan": "Perwakilan pedagang Pasar Wage Purwokerto mendatangi Klinik Hukum Peradi SAI Purwokerto untuk membahas pembentukan Perkumpulan Lintas Pasar Wage sebagai wadah aspirasi.",
+       "media": "Indie Banyumas",
+       "tanggal": "2026-12-14",
+       "url": "https://indiebanyumas.com/aspirasi-pedagang-pasar-wage-tak-tersalurkan-perkumpulan-lintas-disiapkan-jadi-wadah-perlindungan/",
+       "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261214-WA0158.jpg"
+      },
+      {
+       "judul": "Kisah Tempe Keripik Niti Bertahan Hampir 60 Tahun, Oleh-Oleh Legendaris Banyumas yang Setia pada Tradisi",
+       "ringkasan": "Usaha tempe keripik rumahan di Jalan Pramuka, Purwokerto, berdiri sejak 1967 dan dikelola tiga generasi dengan resep yang dipertahankan.",
+       "media": "Indie Banyumas",
+       "tanggal": "2026-12-14",
+       "url": "https://indiebanyumas.com/kisah-tempe-keripik-niti-bertahan-hampir-60-tahun-oleh-oleh-legendaris-banyumas-yang-setia-pada-tradisi/",
+       "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261214-WA0064.jpg"
+      },
+      {
+       "judul": "Yon Daryono Cs Harumkan Banyumas: Peringkat 6 Nasional & Presenter Terbaik I Babak 3",
+       "ringkasan": "Bawaslu Banyumas menempati peringkat 6 dari 514 kabupaten/kota pada Bawaslu Membelajarkan Volume 2, dan presenternya meraih presenter terbaik I nasional babak 3.",
+       "media": "Indie Banyumas",
+       "tanggal": "2026-12-14",
+       "url": "https://indiebanyumas.com/yon-daryono-cs-harumkan-banyumas-peringkat-6-nasional-presenter-terbaik-i-babak-3/",
+       "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261214-WA0182.jpg"
+      },
+      {
+       "judul": "Bupati Banyumas Safari ke Empat Proyek, Pastikan Manfaatnya Nyata bagi Warga",
+       "ringkasan": "Bupati Sadewo meninjau gedung KORMI, etalase pertanian di Pabuaran, alat ICU RSUD Ajibarang, dan penggantian Jembatan Sungai Lopasir; alokasi non-APBD Banyumas 2026 disebut sekitar Rp219 miliar.",
+       "media": "Indie Banyumas",
+       "tanggal": "2026-12-14",
+       "url": "https://indiebanyumas.com/bupati-banyumas-safari-ke-empat-proyek-pastikan-manfaatnya-nyata-bagi-warga/",
+       "gambar": "https://indiebanyumas.com/wp-content/uploads/2026/12/IMG-20261214-WA0217-1024x683.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pajak",
+   "nama": "Aturan pajak terbaru",
+   "item": [
+    {
+     "judul": "Meningkat 10 Persen, DJP Sudah Terbitkan 567.306 SP2DK hingga 11 Desember 2026",
+     "ringkasan": "DJP telah menerbitkan 567.306 SP2DK hingga 11 Desember 2026, naik sekitar 10 persen; Dirjen Pajak menyebut SP2DK sebagai sarana klarifikasi, bukan instrumen penegakan hukum.",
+     "media": "Ortax",
+     "tanggal": "2026-12-14",
+     "url": "https://ortax.org/meningkat-10-persen-djp-sudah-terbitkan-567-306-sp2dk-hingga-11-desember-2026",
+     "gambar": "https://frigg.ortax.org/storage/splash/content/20261214083752-APBN-Kita_Bimo.jpg"
+    },
+    {
+     "judul": "DJP tegaskan tidak berencana ganti PTKP dengan \"itemized deduction\"",
+     "ringkasan": "DJP menegaskan pemerintah tidak berencana mengganti PTKP dengan skema pengurangan berdasarkan perincian pengeluaran, dan fokus menyempurnakan kebijakan PTKP yang berlaku.",
+     "media": "ANTARA",
+     "tanggal": "2026-12-14",
+     "url": "https://www.antaranews.com/berita/5919531/djp-tegaskan-tidak-berencana-ganti-ptkp-dengan-itemized-deduction",
+     "gambar": "https://cdn.antaranews.com/cache/1200x800/2026/12/14/konferensi-pers-apbn-kita-2929923.jpg"
+    },
+    {
+     "judul": "DJP Mulai Periksa Peserta Tax Amnesty, 545 Surat Pemeriksaan Terbit hingga Desember 2026",
+     "ringkasan": "DJP mengawasi peserta Program Pengungkapan Sukarela yang terindikasi belum atau kurang mengungkapkan harta; hingga 7 Desember 2026 ada 26.700 data ditindaklanjuti dan 545 surat pemeriksaan terbit.",
+     "media": "PajakOnline",
+     "tanggal": "2026-12-15",
+     "url": "https://www.pajakonline.com/djp-mulai-periksa-peserta-tax-amnesty-545-surat-pemeriksaan-terbit-hingga-desember-2026",
+     "gambar": ""
+    },
+    {
+     "judul": "DJP Terapkan Skema Baru Pelaporan Data Rekening via Coretax Mulai 2027",
+     "ringkasan": "DJP akan menerapkan skema baru pelaporan data rekening keuangan melalui Coretax mulai 2027 sesuai PMK 108/2025, dengan XML Schema 3.0 menggantikan versi 2.0.",
+     "media": "Bisnis.com",
+     "tanggal": "2026-12-12",
+     "url": "https://ekonomi.bisnis.com/read/20261212/259/2029050/djp-terapkan-skema-baru-pelaporan-data-rekening-via-coretax-mulai-2027",
+     "gambar": ""
+    },
+    {
+     "judul": "Pajak Desember 2026: Sanksi Naik, Penghapusan 100%",
+     "ringkasan": "Tarif bunga sanksi pajak tertinggi naik menjadi 2,31 persen per bulan untuk Desember 2026, sementara penghapusan sanksi hingga 100 persen berlaku sampai 31 Desember 2026 dan diajukan lewat Coretax.",
+     "media": "Journal Arta",
+     "tanggal": "2026-12-12",
+     "url": "https://journalarta.com/news/2026/12/12/pajak-desember-2026-sanksi-naik-penghapusan-100-persen/",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "djp",
+   "nama": "Kemenkeu & DJP",
+   "item": [
+    {
+     "judul": "Kejar Target APBN 2026, DJP Harus Himpun Rp295,9 Triliun di Bulan Terakhir 2026",
+     "ringkasan": "Realisasi penerimaan pajak hingga November 2026 Rp2.014,9 triliun atau 85,5 persen target, sehingga DJP perlu menghimpun Rp295,9 triliun lagi pada Desember untuk mencapai outlook Rp2.310,8 triliun.",
+     "media": "Ortax",
+     "tanggal": "2026-12-14",
+     "url": "https://ortax.org/kejar-target-apbn-2026-djp-harus-himpun-rp295-9-triliun-di-bulan-terakhir-2026",
+     "gambar": "https://frigg.ortax.org/storage/splash/content/20261214071538-Kejar-Target-APBN-2026--DJP-Harus-Himpun-Rp295-9-Triliun-di-Bulan-Terakhir-2026.jpg"
+    },
+    {
+     "judul": "Kejar Target Pajak 2026, SPT Bakal Dicek Satu per Satu",
+     "ringkasan": "DJP memperkuat pengawasan dan menelaah SPT wajib pajak satu per satu untuk mengejar target 2026; realisasi penerimaan pajak hingga Oktober 2026 Rp1.796,8 triliun atau 76,2 persen target.",
+     "media": "Liputan6",
+     "tanggal": "2026-12-12",
+     "url": "https://www.liputan6.com/bisnis/read/8353025/kejar-target-pajak-2026-spt-bakal-dicek-satu-per-satu",
+     "gambar": "https://cdn1-production-images-kly.akamaized.net/afo8XCV_toaAGcfPeDmH0lgW4ok=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3980727/original/003754900_1648714870-20220331-Laporan-SPT-1.jpg"
+    },
+    {
+     "judul": "Jelang Tutup Tahun, Kemenkeu Catat Penerimaan PNBP Tembus Rp 607,1 Triliun",
+     "ringkasan": "Realisasi PNBP hingga November 2026 tercatat Rp607,1 triliun, dan Menkeu menekankan penguatan pengawasan PNBP bersama DJA, BPKP, dan APIP.",
+     "media": "Kontan",
+     "tanggal": "2026-12-10",
+     "url": "https://nasional.kontan.co.id/news/jelang-tutup-tahun-kemenkeu-catat-penerimaan-pnbp-tembus-rp-6071-triliun",
+     "gambar": ""
+    },
+    {
+     "judul": "Sebelas Bulan APBN 2026: Pendapatan Tumbuh 24,1%, Defisit Rp464,7 Triliun, Beban Energi Membesar",
+     "ringkasan": "Pendapatan negara hingga November 2026 mencapai Rp2.919 triliun, tumbuh 24,1 persen, dengan defisit Rp464,7 triliun atau 1,8 persen PDB.",
+     "media": "Investortrust",
+     "tanggal": "2026-12-07",
+     "url": "https://investortrust.id/macro/124826/sebelas-bulan-apbn-2026-pendapatan-tumbuh-24-1-defisit-rp464-7-triliun-beban-energi-membesar",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "jateng",
+   "nama": "Ekonomi Jawa Tengah",
+   "item": [
+    {
+     "judul": "Jateng raih penghargaan Inspirasi Ekonomi atas komitmen perkuat UMKM dan ekraf",
+     "ringkasan": "Pemprov Jawa Tengah menerima penghargaan Inspirasi Ekonomi dari B-Universe atas komitmen menggerakkan UMKM dan ekonomi kreatif; jumlah UMKM Jateng disebut lebih dari 4,45 juta unit.",
+     "media": "ANTARA Jateng",
+     "tanggal": "2026-12-12",
+     "url": "https://jateng.antaranews.com/berita/658799/jateng-raih-penghargaan-inspirasi-ekonomi-atas-komitmen-perkuat-umkm-dan-ekraf",
+     "gambar": "https://cdn.antaranews.com/cache/800x533/2026/12/12/1002456466.jpg"
+    },
+    {
+     "judul": "Ahmad Luthfi Ingin Investasi Jawa Tengah Libatkan UMKM dan Serap Pekerja Lokal",
+     "ringkasan": "Gubernur Ahmad Luthfi menyatakan investasi di Jawa Tengah harus melibatkan UMKM dan pekerja lokal; realisasi investasi Januari-September 2026 tercatat Rp72,54 triliun.",
+     "media": "TIMES Indonesia",
+     "tanggal": "",
+     "url": "https://timesindonesia.co.id/ekonomi/618963/ahmad-luthfi-ingin-investasi-jawa-tengah-libatkan-umkm-dan-serap-pekerja-lokal",
+     "gambar": ""
+    },
+    {
+     "judul": "Kesempatan Terakhir! Bebas Denda Pajak Kendaraan Jateng Berakhir 28 Desember 2026",
+     "ringkasan": "Program Jateng Bebas membebaskan denda PKB dan pajak progresif hingga 28 Desember 2026, sementara pokok pajak kendaraan tetap wajib dibayar.",
+     "media": "Radar Semarang",
+     "tanggal": "2026-12-10",
+     "url": "https://radarsemarang.jawapos.com/semarang/2612100067/kesempatan-terakhir-bebas-denda-pajak-kendaraan-jateng-berakhir-28-desember-2026",
+     "gambar": ""
+    },
+    {
+     "judul": "Pemprov Jateng mendorong investasi padat karya di Pemalang",
+     "ringkasan": "Pemprov Jateng mendorong investasi industri padat karya, termasuk pabrik sepatu PT GVM di Pemalang yang berpotensi menyerap hingga 12 ribu tenaga kerja dengan rencana investasi 90 juta dolar AS.",
+     "media": "ANTARA Jateng",
+     "tanggal": "2026-12-09",
+     "url": "https://jateng.antaranews.com/berita/658171/pemprov-jateng-mendorong-investasi-padat-karya-di-pemalang",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "desa",
+   "nama": "Kebijakan pemerintah desa",
+   "item": [
+    {
+     "judul": "Menkop Sebut 31 Ribu Gedung Kopdes Merah Putih Rampung Dibangun",
+     "ringkasan": "Menkop Ferry Juliantono menyebut 31 ribu gedung Kopdes Merah Putih rampung dibangun, lebih dari 10 ribu sudah beroperasi, dan ditargetkan 15-20 ribu beroperasi hingga akhir Desember 2026.",
+     "media": "CNN Indonesia",
+     "tanggal": "2026-12-14",
+     "url": "https://cnnindonesia.com/ekonomi/20261214135353-92-1438618/menkop-sebut-31-ribu-gedung-kopdes-merah-putih-rampung-dibangun",
+     "gambar": "https://akcdn.detik.net.id/visual/2026/06/17/menkop-respons-soal-demo-mahasiswa-yang-minta-evaluasi-kopdes-1781681017248_169.png?w=1200"
+    },
+    {
+     "judul": "Mendes Yandri Jelaskan soal Dana Miliaran Mengalir ke Tiap Desa",
+     "ringkasan": "Di Klaten, Mendes Yandri Susanto menjelaskan banyak dana masuk ke desa melalui berbagai program, dan Dana Desa disalurkan dalam bentuk Kopdes Merah Putih.",
+     "media": "detikJateng",
+     "tanggal": "2026-12-14",
+     "url": "https://www.detik.com/jateng/berita/d-8797043/mendes-yandri-jelaskan-soal-dana-miliaran-mengalir-ke-tiap-desa",
+     "gambar": "https://awsimages.detik.net.id/api/wm/2026/12/14/menteri-desa-dan-pdt-yandri-susanto-saat-di-ponggok-klaten-minggu-13122026-malam-1797219273647_169.jpeg?wid=54&w=1200&v=1&t=jpeg"
+    },
+    {
+     "judul": "20 Ribu Kopdes Merah Putih Ditargetkan Beroperasi Bulan Ini",
+     "ringkasan": "Menkop menargetkan 15.000 sampai 20.000 KDKMP beroperasi pada akhir 2026, sementara sekitar 10.000 sudah beroperasi.",
+     "media": "detikFinance",
+     "tanggal": "2026-12-14",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8797191/20-ribu-kopdes-merah-putih-ditargetkan-beroperasi-bulan-ini",
+     "gambar": ""
+    },
+    {
+     "judul": "Kopdes Gerakkan Ekonomi Desa Melalui Layanan dan Aktivitas Usaha",
+     "ringkasan": "Koperasi Desa/Kelurahan Merah Putih didorong menjadi penggerak ekonomi desa lewat kebutuhan pokok, distribusi LPG, dan pemasaran produk UMKM; di Muria Raya 58.232 tabung LPG 3 kg disalurkan ke 662 KDKMP per 1 Desember 2026.",
+     "media": "CNBC Indonesia",
+     "tanggal": "2026-12-12",
+     "url": "https://cnbcindonesia.com/news/20261212185143-4-793632/kopdes-gerakkan-ekonomi-desa-melalui-layanan-dan-aktivitas-usaha",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "kampus",
+   "nama": "Universitas (Unsoed)",
+   "item": [
+    {
+     "judul": "Dugaan Korupsi di Unsoed: Salah Satu Tersangka Buat Pengakuan Bersalah ke KPK dan Siap Jadi Saksi Mahkota",
+     "ringkasan": "Dalam kasus dugaan korupsi di Unsoed, salah satu tersangka disebut membuat pengakuan bersalah kepada KPK dan siap menjadi saksi mahkota.",
+     "media": "Serayunews",
+     "tanggal": "2026-12-14",
+     "url": "https://serayunews.com/dugaan-korupsi-di-unsoed-salah-satu-tersangka-buat-pengakuan-bersalah-ke-kpk-dan-siap-jadi-saksi-mahkota",
+     "gambar": "https://serayunews.pw/wp-content/uploads/2026/12/her-900x675.jpg"
+    },
+    {
+     "judul": "UNAIC–Unsoed Berdayakan Warga Welahan Wetan, Madu dan TOGA Naik Kelas",
+     "ringkasan": "UNAIC dan Unsoed memberdayakan warga Welahan Wetan melalui pengembangan madu dan tanaman obat keluarga.",
+     "media": "Suara Merdeka Banyumas",
+     "tanggal": "",
+     "url": "https://banyumas.suaramerdeka.com/pendidikan/0918038669/unaicunsoed-berdayakan-warga-welahan-wetan-madu-dan-toga-naik-kelas",
+     "gambar": ""
+    },
+    {
+     "judul": "Badan Karantina Indonesia Bersama UPTP Karir UIN Saizu Gelar Sekolah Ekspor 2026, Dorong Mahasiswa Tembus Pasar Global",
+     "ringkasan": "Badan Karantina Indonesia bersama UPTP Karir UIN Saizu menggelar Sekolah Ekspor 2026 untuk mendorong mahasiswa menembus pasar global.",
+     "media": "Serayunews",
+     "tanggal": "2026-12-13",
+     "url": "https://serayunews.com/badan-karantina-indonesia-bersama-uptp-karir-uin-saizu-gelar-sekolah-ekspor-2026-dorong-mahasiswa-tembus-pasar-global",
+     "gambar": ""
+    },
+    {
+     "judul": "Ratusan Mahasiswa UIN Saizu Dibekali Pengetahuan Ekspor",
+     "ringkasan": "Sekitar 200 mahasiswa UIN Saizu Purwokerto mengikuti Sekolah Ekspor 2026 bersama Badan Karantina Indonesia pada 12 Desember 2026.",
+     "media": "RMOL",
+     "tanggal": "2026-12-12",
+     "url": "https://rmol.id/nusantara/read/2026/12/12/731620/ratusan-mahasiswa-uin-saizu-dibekali-pengetahuan-ekspor",
+     "gambar": ""
+    },
+    {
+     "judul": "12 Mahasiswa Unsoed Terjebak Banjir di Sungai Lirip Baturraden Dievakuasi Selamat oleh Tim SAR",
+     "ringkasan": "Sebanyak 12 mahasiswa Unsoed yang terjebak banjir di Sungai Lirip, Baturraden, dievakuasi dalam keadaan selamat oleh tim SAR.",
+     "media": "Serayunews",
+     "tanggal": "",
+     "url": "https://serayunews.com/12-mahasiswa-unsoed-terjebak-banjir-di-sungai-lirip-baturraden-dievakuasi-selamat-oleh-tim-sar",
+     "gambar": ""
+    },
+    {
+     "judul": "Fatayat NU Purwokerto Timur dan Telkom University Dorong Digitalisasi Kesiapan Sertifikasi Halal UMKM",
+     "ringkasan": "Fatayat NU Purwokerto Timur bersama Telkom University Purwokerto memperkenalkan SIM-HALAL, sistem digital pemetaan kesiapan sertifikasi halal UMKM, pada 10 Desember 2026.",
+     "media": "Indie Banyumas",
+     "tanggal": "2026-12-13",
+     "url": "https://indiebanyumas.com/fatayat-nu-purwokerto-timur-dan-telkom-university-dorong-digitalisasi-kesiapan-sertifikasi-halal-umkm/",
+     "gambar": ""
+    }
+   ]
+  },
+  {
+   "id": "psn",
+   "nama": "Proyek nasional & kebijakan terkait pajak",
+   "item": [
+    {
+     "judul": "KAI hingga Bulog Bakal Terima PMN Rp 11,47 Triliun",
+     "ringkasan": "Pemerintah mengajukan PMN Rp11,47 triliun ke Komisi XI DPR untuk KAI, Len Industri, SMF, dan Bulog guna mendukung program prioritas nasional.",
+     "media": "Beritasatu",
+     "tanggal": "2026-12-07",
+     "url": "https://www.beritasatu.com/ekonomi/3046628/kai-hingga-bulog-bakal-terima-pmn-rp-1147-triliun",
+     "gambar": "https://img2.beritasatu.com/cache/beritasatu/960x620-w/2026/12/1796318821-5000x3333.webp"
+    },
+    {
+     "judul": "Diskon Tol Nataru 2026-2027 Direncanakan 30 Persen, Ini Jadwal yang Dibahas",
+     "ringkasan": "Pemerintah menyiapkan rencana diskon tarif tol sekitar 30 persen selama tiga hari pada libur Nataru 2026/2027 di Jawa dan Sumatra, namun jadwalnya belum final.",
+     "media": "Pewarta",
+     "tanggal": "2026-12-04",
+     "url": "https://www.pewarta.co.id/2026/12/diskon-tol-nataru-2026-2027-direncanakan-30-persen-ini-jadwal-yang-dibahas.html",
+     "gambar": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI5jdr3oEuISzjU3Z8HqKtzHchfvui82PdLSc8hN0djN2fvh6ML6U_Ai4saIKPLUVEhs4gv7MnLUCfhsyEnjPdcoje9yrIvKPuQ2oBtjiND1mMU9Y-Sl5jK2lsqr3e2oWu5SZ7oMeYx6v6gacVd2RRzYqC7AcXWwAwnl80Q8zsteWjBMEIIKVJYefUlKU/w1200-h675-p-k-no-nu/diskon-tol-nataru-2026-2027-direncanakan-30-persen-ini-jadwal-yang-dibahas.jpg"
+    },
+    {
+     "judul": "Danantara hingga Email DJP, Ini Aturan dan Pengumuman Pajak November",
+     "ringkasan": "Rekap aturan pajak November 2026, antara lain PP 41/2026 tentang perlakuan pajak transaksi BPI Danantara dan holding BUMN, serta pengumuman DJP soal email imbauan.",
+     "media": "DDTCNews",
+     "tanggal": "2026-12-02",
+     "url": "https://news.ddtc.co.id/berita/download-peraturan/1824583/danantara-hingga-email-djp-ini-aturan-dan-pengumuman-pajak-november",
+     "gambar": ""
+    },
+    {
+     "judul": "Kakorlantas Cek Jalur Tol Jateng-DIY Jelang Nataru 2026, One Way hingga Antisipasi Banjir",
+     "ringkasan": "Kakorlantas Polri mengecek jalur tol Jawa Tengah-DIY menjelang Nataru 2026, termasuk rencana one way dan antisipasi banjir.",
+     "media": "BeritaTrans",
+     "tanggal": "2026-12-04",
+     "url": "https://beritatrans.com/news/fb66925b-144f-4c33-a17d-0cacc25d0c9d",
+     "gambar": ""
+    }
+   ]
+  }
+ ]
+}
